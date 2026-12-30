@@ -1,0 +1,16 @@
+{
+ "id": "02TOAidx.pZgRsbCjHrIJTzwUNQ-",
+ "series": "KSA February 2005",
+ "title": "Patricia Hansen 1",
+ "speaker": "Patricia Hansen",
+ "named": true,
+ "added": "2026-12-30T18:27:37",
+ "tracks": [
+  {
+   "file": "01.mp3",
+   "title": "Part 1",
+   "seconds": 3703
+  }
+ ],
+ "cleaned": "deep-filter 0.5.6 full"
+}
