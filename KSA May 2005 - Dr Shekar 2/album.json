@@ -1,0 +1,18 @@
+{
+ "id": "QJoUi8.eDLH488MXD2Lo0gAt9hE-",
+ "series": "KSA May 2005",
+ "title": "Dr. Shekar 2",
+ "speaker": "Dr. Shekar",
+ "named": true,
+ "added": "2026-12-30T16:03:42",
+ "tracks": [
+  {
+   "file": "01.mp3",
+   "title": "Part 1",
+   "seconds": 2695
+  }
+ ],
+ "damaged": {
+  "1": 4
+ }
+}
