@@ -1,0 +1,16 @@
+{
+ "id": "BQ.pORvsao5uvG4YLuYnlDcqu6g-",
+ "series": "KSA February 2005",
+ "title": "John Douillard Q&A 2",
+ "speaker": "John Douillard Q&A",
+ "named": true,
+ "added": "2026-12-30T18:50:51",
+ "tracks": [
+  {
+   "file": "01.mp3",
+   "title": "Part 1",
+   "seconds": 4045
+  }
+ ],
+ "cleaned": "deep-filter 0.5.6 full"
+}
