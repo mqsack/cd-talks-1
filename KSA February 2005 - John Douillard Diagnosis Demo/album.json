@@ -1,0 +1,16 @@
+{
+ "id": "waDdWP9IG0VMmNhCvbidZ1N2WiE-",
+ "series": "KSA February 2005",
+ "title": "John Douillard Diagnosis Demo",
+ "speaker": "",
+ "named": true,
+ "added": "2026-12-30T18:53:45",
+ "tracks": [
+  {
+   "file": "01.mp3",
+   "title": "Part 1",
+   "seconds": 3136
+  }
+ ],
+ "cleaned": "deep-filter 0.5.6 full"
+}
